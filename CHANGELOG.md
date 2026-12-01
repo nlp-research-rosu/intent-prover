@@ -6,6 +6,12 @@ Maintainers: add a line under Unreleased in the same pull request as the change.
 
 ## [Unreleased]
 
+### Changed
+
+- Scan warns and continues when the upload has no `.intent` requirements. The default blank brief no longer counts as requirements.
+
+## [1.4.0] - 2026-11-19
+
 ### Fixed
 
 - Build the Linux x64 and ARM64 CLI releases against Debian 12 (glibc 2.36).
