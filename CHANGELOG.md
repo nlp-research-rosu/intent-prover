@@ -6,6 +6,8 @@ Maintainers: add a line under Unreleased in the same pull request as the change.
 
 ## [Unreleased]
 
+## [1.4.1] - 2026-12-02
+
 ### Changed
 
 - Scan warns and continues when the upload has no `.intent` requirements. The default blank brief no longer counts as requirements.
